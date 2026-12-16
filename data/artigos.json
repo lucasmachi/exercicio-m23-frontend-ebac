@@ -1,0 +1,70 @@
+[
+  {
+    "titulo": "O poder de aprender continuamente",
+    "autor": "Marina Costa",
+    "data": "12 de dezembro de 2026",
+    "dataIso": "2026-12-12",
+    "categoria": "DESENVOLVIMENTO",
+    "resumo": "Em um mundo que muda o tempo todo, aprender deixou de ser uma etapa da vida e se tornou uma habilidade para a vida inteira.",
+    "tempoLeitura": 5,
+    "conteudo": [
+      "Durante muito tempo, aprender foi tratado como uma fase com começo, meio e fim. Primeiro vinha a escola, depois a universidade e, por último, a entrada no mercado de trabalho. Essa sequência já não representa a realidade de um mundo em transformação constante.",
+      "Novas ferramentas, profissões e formas de resolver problemas aparecem em um ritmo acelerado. Nesse cenário, a capacidade de aprender continuamente se torna tão importante quanto o conhecimento que já acumulamos.",
+      "Aprender continuamente não significa estudar sem descanso ou tentar dominar todos os assuntos. Significa manter a curiosidade ativa, reconhecer quando precisamos de uma nova habilidade e encontrar maneiras práticas de desenvolvê-la.",
+      "Um bom começo é transformar a aprendizagem em parte da rotina. Ler algumas páginas, testar uma ferramenta, construir um pequeno projeto ou conversar com alguém que pensa diferente são atitudes simples que ampliam nossa compreensão.",
+      "Também é importante aceitar o desconforto de não saber. Todo aprendizado envolve dúvidas, tentativas e erros. Em vez de interpretar essas etapas como sinais de incapacidade, podemos enxergá-las como parte natural do processo.",
+      "No fim, aprender continuamente é desenvolver abertura para mudar de ideia, experimentar caminhos e continuar fazendo perguntas. O conhecimento não é um destino: é uma jornada que acompanha toda a vida."
+    ]
+  },
+  {
+    "titulo": "Como a tecnologia transforma a criatividade",
+    "autor": "Rafael Mendes",
+    "data": "8 de dezembro de 2026",
+    "dataIso": "2026-12-08",
+    "categoria": "TECNOLOGIA",
+    "resumo": "Ferramentas digitais não substituem a imaginação. Quando usadas com intenção, elas ampliam as possibilidades de criar e compartilhar.",
+    "tempoLeitura": 6,
+    "conteudo": [
+      "A criatividade costuma ser associada a uma capacidade exclusivamente humana: imaginar possibilidades, combinar referências e dar forma a ideias. A tecnologia não elimina esse processo. Ela oferece novos meios para explorá-lo.",
+      "Softwares de edição, ambientes de programação, ferramentas de prototipagem e plataformas colaborativas reduziram barreiras que antes limitavam muitos projetos. Hoje, uma ideia pode sair do papel e ganhar uma primeira versão em poucas horas.",
+      "Isso não significa que toda ferramenta produza criatividade automaticamente. O resultado depende das perguntas que fazemos, das referências que reunimos e das escolhas que tomamos ao longo do caminho.",
+      "Uma boa prática é começar pelo problema, e não pela ferramenta. Entender o que queremos comunicar ou construir ajuda a escolher recursos que realmente contribuem para o objetivo.",
+      "A tecnologia também facilita a colaboração. Pessoas com conhecimentos diferentes podem trabalhar no mesmo projeto, compartilhar versões e construir soluções que dificilmente surgiriam de forma isolada.",
+      "Quando a usamos com intenção, a tecnologia deixa de ser apenas um conjunto de recursos e se transforma em um espaço de experimentação. A criatividade continua sendo nossa responsabilidade; as ferramentas ampliam o que podemos fazer com ela."
+    ]
+  },
+  {
+    "titulo": "Pequenos hábitos, grandes mudanças",
+    "autor": "Beatriz Almeida",
+    "data": "2 de dezembro de 2026",
+    "dataIso": "2026-12-02",
+    "categoria": "ESTILO DE VIDA",
+    "resumo": "Mudanças consistentes raramente acontecem de uma vez. São as pequenas decisões repetidas que constroem resultados duradouros.",
+    "tempoLeitura": 4,
+    "conteudo": [
+      "Quando pensamos em mudar alguma coisa na nossa vida, é comum imaginar uma transformação radical. Criamos metas ambiciosas e esperamos que a motivação seja suficiente para manter o ritmo.",
+      "O problema é que grandes mudanças exigem energia e organização. Quando dependemos apenas da empolgação inicial, qualquer imprevisto pode interromper o progresso.",
+      "Há outra maneira de começar: escolher uma ação pequena o bastante para ser repetida. Ler por dez minutos, organizar a mesa antes de trabalhar ou caminhar um pouco todos os dias são exemplos de hábitos simples.",
+      "A repetição ajuda a reduzir o esforço necessário para agir. Com o tempo, uma atividade que parecia exigir muita disciplina pode se encaixar naturalmente na rotina.",
+      "Também vale acompanhar o progresso sem transformar cada dia em uma avaliação. Alguns dias serão melhores do que outros. O importante é retomar o hábito, em vez de abandonar o objetivo por causa de uma interrupção.",
+      "Grandes resultados podem nascer de ações discretas. Ao escolher passos sustentáveis e dar tempo para que eles se acumulem, criamos mudanças que têm mais chances de permanecer."
+    ]
+  },
+  {
+    "titulo": "Por que boas perguntas importam",
+    "autor": "Daniel Ribeiro",
+    "data": "25 de novembro de 2026",
+    "dataIso": "2026-11-25",
+    "categoria": "REFLEXÕES",
+    "resumo": "Perguntar melhor é uma forma de pensar melhor. Uma boa pergunta abre caminhos que respostas rápidas nem sempre conseguem mostrar.",
+    "tempoLeitura": 5,
+    "conteudo": [
+      "Estamos acostumados a valorizar respostas rápidas. Em muitos contextos, saber encontrar uma solução imediatamente parece ser a principal demonstração de conhecimento.",
+      "Mas antes de procurar uma resposta, precisamos entender o que realmente queremos descobrir. Uma pergunta bem formulada delimita o problema, revela pressupostos e ajuda a identificar informações relevantes.",
+      "Perguntar por que algo acontece é diferente de perguntar como podemos mudar esse cenário. Da mesma forma, investigar quem é afetado por uma decisão pode revelar aspectos que uma análise puramente técnica deixaria de lado.",
+      "Boas perguntas também exigem disposição para ouvir. Quando conversamos com outras pessoas, podemos descobrir que o problema foi definido de maneira incompleta ou que existem perspectivas que ainda não consideramos.",
+      "Uma maneira prática de melhorar nossas perguntas é evitar aceitar a primeira formulação como definitiva. Podemos investigar o contexto, esclarecer termos e separar aquilo que sabemos daquilo que estamos supondo.",
+      "Uma resposta útil começa, muitas vezes, com uma pergunta melhor. Cultivar essa habilidade torna o aprendizado mais profundo e as decisões mais conscientes."
+    ]
+  }
+]
