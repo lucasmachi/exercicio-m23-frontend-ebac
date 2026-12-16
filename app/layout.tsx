@@ -1,4 +1,6 @@
+
 import type { Metadata } from "next";
+import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -28,26 +30,35 @@ export default function RootLayout({
         <div className="site-shell">
           <header className="site-header">
             <div className="header-inner">
-              <a className="brand" href="/" aria-label="Entrelinhas, página inicial">
+              <Link
+                className="brand"
+                href="/"
+                aria-label="Entrelinhas, página inicial"
+              >
                 <span className="brand-mark">e.</span>
                 <span>entrelinhas</span>
-              </a>
+              </Link>
+
               <nav className="main-nav" aria-label="Navegação principal">
-                <a href="/">Início</a>
-                <a href="/#artigos">Artigos</a>
-                <a href="/#sobre">Sobre</a>
+                <Link href="/">Início</Link>
+                <Link href="/#artigos">Artigos</Link>
+                <Link href="/#sobre">Sobre</Link>
               </nav>
             </div>
           </header>
+
           <main>{children}</main>
+
           <footer className="site-footer">
             <div className="footer-inner">
-              <a className="brand footer-brand" href="/">
+              <Link className="brand footer-brand" href="/">
                 <span className="brand-mark">e.</span>
                 <span>entrelinhas</span>
-              </a>
+              </Link>
               <p>Ideias que merecem ser lidas.</p>
-              <span className="copyright">© {new Date().getFullYear()} Entrelinhas</span>
+              <span className="copyright">
+                © {new Date().getFullYear()} Entrelinhas
+              </span>
             </div>
           </footer>
         </div>
